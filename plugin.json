@@ -1,0 +1,1 @@
+{"apiVersion":1,"author":"Mewi Studio","description":"抖音热榜、解析分享链接视频信息","entry":"main.py","id":"douyin","name":"刷抖音","permissions":["message.receive","message.reply","log","config","network"],"version":"1.0.0"}
